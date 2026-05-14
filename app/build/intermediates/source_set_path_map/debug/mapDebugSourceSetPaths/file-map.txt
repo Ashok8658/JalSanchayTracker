@@ -1,0 +1,64 @@
+com.jalsanchay.tracker.app-jetified-ui-unit-release-0 C:\Users\ASHOK\.gradle\caches\transforms-3\04241c845bfe7db6e6f1c002f615fddf\transformed\jetified-ui-unit-release\res
+com.jalsanchay.tracker.app-jetified-ui-graphics-release-1 C:\Users\ASHOK\.gradle\caches\transforms-3\06bfa77256c95388dffe969fd326eb29\transformed\jetified-ui-graphics-release\res
+com.jalsanchay.tracker.app-lifecycle-runtime-2.7.0-2 C:\Users\ASHOK\.gradle\caches\transforms-3\08f16f6bec88a0889638aec616cdc6f2\transformed\lifecycle-runtime-2.7.0\res
+com.jalsanchay.tracker.app-jetified-lifecycle-livedata-core-ktx-2.7.0-3 C:\Users\ASHOK\.gradle\caches\transforms-3\0b9aec21d4f906993a547f0735e3cce6\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\res
+com.jalsanchay.tracker.app-jetified-core-ktx-1.12.0-4 C:\Users\ASHOK\.gradle\caches\transforms-3\0e24a6f12e36e55f7e6405d9591aa3b1\transformed\jetified-core-ktx-1.12.0\res
+com.jalsanchay.tracker.app-jetified-ui-release-5 C:\Users\ASHOK\.gradle\caches\transforms-3\153ff7d095200452e1f9e963a539d2cf\transformed\jetified-ui-release\res
+com.jalsanchay.tracker.app-jetified-material-release-6 C:\Users\ASHOK\.gradle\caches\transforms-3\17a3cc021a3036fd85359bcc83be9a61\transformed\jetified-material-release\res
+com.jalsanchay.tracker.app-jetified-runtime-saveable-release-7 C:\Users\ASHOK\.gradle\caches\transforms-3\1d418df11ddd36c83a49e0e3bad49f26\transformed\jetified-runtime-saveable-release\res
+com.jalsanchay.tracker.app-jetified-activity-compose-1.8.2-8 C:\Users\ASHOK\.gradle\caches\transforms-3\24ff82808f266264839ca550ed302947\transformed\jetified-activity-compose-1.8.2\res
+com.jalsanchay.tracker.app-jetified-ui-tooling-preview-release-9 C:\Users\ASHOK\.gradle\caches\transforms-3\25cc805e498f292663fe083e43fcdbdc\transformed\jetified-ui-tooling-preview-release\res
+com.jalsanchay.tracker.app-navigation-runtime-ktx-2.7.7-10 C:\Users\ASHOK\.gradle\caches\transforms-3\260af11f65c72bb4f42c07bdc7364cf8\transformed\navigation-runtime-ktx-2.7.7\res
+com.jalsanchay.tracker.app-work-runtime-ktx-2.9.0-11 C:\Users\ASHOK\.gradle\caches\transforms-3\2890ae3c17641e442b4ac952aea5f36e\transformed\work-runtime-ktx-2.9.0\res
+com.jalsanchay.tracker.app-jetified-profileinstaller-1.3.0-12 C:\Users\ASHOK\.gradle\caches\transforms-3\29a83ca1de270b97d396ff68292a5401\transformed\jetified-profileinstaller-1.3.0\res
+com.jalsanchay.tracker.app-jetified-activity-ktx-1.8.2-13 C:\Users\ASHOK\.gradle\caches\transforms-3\2b34b6c7c2c065fcbe6d67d945a73331\transformed\jetified-activity-ktx-1.8.2\res
+com.jalsanchay.tracker.app-room-runtime-2.6.1-14 C:\Users\ASHOK\.gradle\caches\transforms-3\2e422949c7ff34b43c240c5f6b28cd64\transformed\room-runtime-2.6.1\res
+com.jalsanchay.tracker.app-jetified-navigation-compose-2.7.7-15 C:\Users\ASHOK\.gradle\caches\transforms-3\3b6dc5be8f6fd44665d3029eb2bc86db\transformed\jetified-navigation-compose-2.7.7\res
+com.jalsanchay.tracker.app-jetified-ui-text-release-16 C:\Users\ASHOK\.gradle\caches\transforms-3\4091717d2e7acd218e1e67733da0503f\transformed\jetified-ui-text-release\res
+com.jalsanchay.tracker.app-jetified-material-icons-core-release-17 C:\Users\ASHOK\.gradle\caches\transforms-3\4ac0cf50e0ea388e4fe47cb6a8c0257e\transformed\jetified-material-icons-core-release\res
+com.jalsanchay.tracker.app-jetified-datastore-preferences-1.0.0-18 C:\Users\ASHOK\.gradle\caches\transforms-3\4fd98b44231dfb3984535b04d4d43ade\transformed\jetified-datastore-preferences-1.0.0\res
+com.jalsanchay.tracker.app-jetified-foundation-release-19 C:\Users\ASHOK\.gradle\caches\transforms-3\5428e876e6c1900193070fa6f8548a8a\transformed\jetified-foundation-release\res
+com.jalsanchay.tracker.app-jetified-room-ktx-2.6.1-20 C:\Users\ASHOK\.gradle\caches\transforms-3\5a88d7280a96865bc4f30f2e41421ec5\transformed\jetified-room-ktx-2.6.1\res
+com.jalsanchay.tracker.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-21 C:\Users\ASHOK\.gradle\caches\transforms-3\5b6c57ca12c33d6356b9b6e74e9bbc78\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.jalsanchay.tracker.app-jetified-datastore-1.0.0-22 C:\Users\ASHOK\.gradle\caches\transforms-3\5eb606e4b9815e093b74175e127f5684\transformed\jetified-datastore-1.0.0\res
+com.jalsanchay.tracker.app-jetified-ui-tooling-data-release-23 C:\Users\ASHOK\.gradle\caches\transforms-3\5f75dca323ee5a85bd7b664db459e82f\transformed\jetified-ui-tooling-data-release\res
+com.jalsanchay.tracker.app-jetified-ui-tooling-release-24 C:\Users\ASHOK\.gradle\caches\transforms-3\642e29f1036805a0ef2b24e861e4ddb4\transformed\jetified-ui-tooling-release\res
+com.jalsanchay.tracker.app-jetified-material3-1.1.2-25 C:\Users\ASHOK\.gradle\caches\transforms-3\65928b5f6d1b731624ea3d9721849a50\transformed\jetified-material3-1.1.2\res
+com.jalsanchay.tracker.app-jetified-annotation-experimental-1.3.0-26 C:\Users\ASHOK\.gradle\caches\transforms-3\66f5c46e1011f69465a06d5ab15efd6a\transformed\jetified-annotation-experimental-1.3.0\res
+com.jalsanchay.tracker.app-lifecycle-livedata-core-2.7.0-27 C:\Users\ASHOK\.gradle\caches\transforms-3\6e51ff8b44579d0dc55c96d1acb97d95\transformed\lifecycle-livedata-core-2.7.0\res
+com.jalsanchay.tracker.app-navigation-common-ktx-2.7.7-28 C:\Users\ASHOK\.gradle\caches\transforms-3\7a125a0de36c18f3380a800ad72f4d78\transformed\navigation-common-ktx-2.7.7\res
+com.jalsanchay.tracker.app-navigation-runtime-2.7.7-29 C:\Users\ASHOK\.gradle\caches\transforms-3\7ae9aa4adf702f60f97fcf25c22a9efe\transformed\navigation-runtime-2.7.7\res
+com.jalsanchay.tracker.app-jetified-savedstate-1.2.1-30 C:\Users\ASHOK\.gradle\caches\transforms-3\7bdfeb70b9cc97f55176789c9573a763\transformed\jetified-savedstate-1.2.1\res
+com.jalsanchay.tracker.app-jetified-ui-geometry-release-31 C:\Users\ASHOK\.gradle\caches\transforms-3\825e289cd89d4b8566fdcbcfbb50cf0c\transformed\jetified-ui-geometry-release\res
+com.jalsanchay.tracker.app-jetified-lifecycle-runtime-ktx-2.7.0-32 C:\Users\ASHOK\.gradle\caches\transforms-3\8d1156817a62ca984f74543575e0fc6d\transformed\jetified-lifecycle-runtime-ktx-2.7.0\res
+com.jalsanchay.tracker.app-jetified-lifecycle-process-2.7.0-33 C:\Users\ASHOK\.gradle\caches\transforms-3\96c8b10499d54d5f085629c7beae60a8\transformed\jetified-lifecycle-process-2.7.0\res
+com.jalsanchay.tracker.app-sqlite-2.4.0-34 C:\Users\ASHOK\.gradle\caches\transforms-3\977cc2260767d846bf40910d9da44ec1\transformed\sqlite-2.4.0\res
+com.jalsanchay.tracker.app-jetified-customview-poolingcontainer-1.0.0-35 C:\Users\ASHOK\.gradle\caches\transforms-3\9c317c090e0af7c832804b7842c94134\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.jalsanchay.tracker.app-lifecycle-livedata-2.7.0-36 C:\Users\ASHOK\.gradle\caches\transforms-3\9cf7308628f1dcf82e2328c1b50c95af\transformed\lifecycle-livedata-2.7.0\res
+com.jalsanchay.tracker.app-jetified-lifecycle-viewmodel-ktx-2.7.0-37 C:\Users\ASHOK\.gradle\caches\transforms-3\9ef07a98f97d70447a0729e59beea06b\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\res
+com.jalsanchay.tracker.app-jetified-startup-runtime-1.1.1-38 C:\Users\ASHOK\.gradle\caches\transforms-3\9fc4ea89aa0a5a4ec199d7f8af335a08\transformed\jetified-startup-runtime-1.1.1\res
+com.jalsanchay.tracker.app-jetified-lifecycle-service-2.7.0-39 C:\Users\ASHOK\.gradle\caches\transforms-3\a19a1602563936eaefb429a9afc4f639\transformed\jetified-lifecycle-service-2.7.0\res
+com.jalsanchay.tracker.app-jetified-material-icons-extended-release-40 C:\Users\ASHOK\.gradle\caches\transforms-3\a2b758b873ce8f8ab67f03b518fa73d0\transformed\jetified-material-icons-extended-release\res
+com.jalsanchay.tracker.app-work-runtime-2.9.0-41 C:\Users\ASHOK\.gradle\caches\transforms-3\a6d8e0d61df99cafbd5cf94016ecc7c3\transformed\work-runtime-2.9.0\res
+com.jalsanchay.tracker.app-navigation-common-2.7.7-42 C:\Users\ASHOK\.gradle\caches\transforms-3\a79a564772cc1135e6a2c592f352fadd\transformed\navigation-common-2.7.7\res
+com.jalsanchay.tracker.app-jetified-animation-core-release-43 C:\Users\ASHOK\.gradle\caches\transforms-3\b124038bc953e6d92763ce7cb98d780a\transformed\jetified-animation-core-release\res
+com.jalsanchay.tracker.app-core-1.12.0-44 C:\Users\ASHOK\.gradle\caches\transforms-3\b9b080d0000ba49061c5b3e2286b6963\transformed\core-1.12.0\res
+com.jalsanchay.tracker.app-jetified-ui-test-manifest-1.6.0-45 C:\Users\ASHOK\.gradle\caches\transforms-3\bc855d1a3a29e855dac30930dbe60666\transformed\jetified-ui-test-manifest-1.6.0\res
+com.jalsanchay.tracker.app-jetified-runtime-release-46 C:\Users\ASHOK\.gradle\caches\transforms-3\c048d1744781a4d7f12df74c570e942f\transformed\jetified-runtime-release\res
+com.jalsanchay.tracker.app-jetified-foundation-layout-release-47 C:\Users\ASHOK\.gradle\caches\transforms-3\c08d33b360f6925437599b1b79e32748\transformed\jetified-foundation-layout-release\res
+com.jalsanchay.tracker.app-jetified-emoji2-1.3.0-48 C:\Users\ASHOK\.gradle\caches\transforms-3\c30b5058849311d8de4e77632741ab5c\transformed\jetified-emoji2-1.3.0\res
+com.jalsanchay.tracker.app-jetified-animation-release-49 C:\Users\ASHOK\.gradle\caches\transforms-3\d4d6ea398085c5bba747f79b2c029e22\transformed\jetified-animation-release\res
+com.jalsanchay.tracker.app-lifecycle-viewmodel-2.7.0-50 C:\Users\ASHOK\.gradle\caches\transforms-3\df1aa394b881e1490567432105db8269\transformed\lifecycle-viewmodel-2.7.0\res
+com.jalsanchay.tracker.app-sqlite-framework-2.4.0-51 C:\Users\ASHOK\.gradle\caches\transforms-3\e0bf51a7bd0b2c5416b4d28889c7581d\transformed\sqlite-framework-2.4.0\res
+com.jalsanchay.tracker.app-jetified-activity-1.8.2-52 C:\Users\ASHOK\.gradle\caches\transforms-3\e0cb87a455c91f2998ebff0e0599f12d\transformed\jetified-activity-1.8.2\res
+com.jalsanchay.tracker.app-jetified-ui-util-release-53 C:\Users\ASHOK\.gradle\caches\transforms-3\e50ab503ac8912f234d5829bcd17f1bf\transformed\jetified-ui-util-release\res
+com.jalsanchay.tracker.app-jetified-savedstate-ktx-1.2.1-54 C:\Users\ASHOK\.gradle\caches\transforms-3\f1ba5b498c24c441d5efc23442a4294b\transformed\jetified-savedstate-ktx-1.2.1\res
+com.jalsanchay.tracker.app-core-runtime-2.2.0-55 C:\Users\ASHOK\.gradle\caches\transforms-3\f3aa2dc4d62b273ea1bfda6219912345\transformed\core-runtime-2.2.0\res
+com.jalsanchay.tracker.app-jetified-lifecycle-viewmodel-compose-2.7.0-56 C:\Users\ASHOK\.gradle\caches\transforms-3\f8cd634cc5af17c16d783aeda0ee5d9a\transformed\jetified-lifecycle-viewmodel-compose-2.7.0\res
+com.jalsanchay.tracker.app-jetified-material-ripple-release-57 C:\Users\ASHOK\.gradle\caches\transforms-3\face791ca8e73691c0fa12f0d2401685\transformed\jetified-material-ripple-release\res
+com.jalsanchay.tracker.app-resValues-58 C:\Users\ASHOK\Downloads\Jal Sanchay tracker\app\build\generated\res\resValues\debug
+com.jalsanchay.tracker.app-packageDebugResources-59 C:\Users\ASHOK\Downloads\Jal Sanchay tracker\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.jalsanchay.tracker.app-packageDebugResources-60 C:\Users\ASHOK\Downloads\Jal Sanchay tracker\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.jalsanchay.tracker.app-debug-61 C:\Users\ASHOK\Downloads\Jal Sanchay tracker\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.jalsanchay.tracker.app-debug-62 C:\Users\ASHOK\Downloads\Jal Sanchay tracker\app\src\debug\res
+com.jalsanchay.tracker.app-main-63 C:\Users\ASHOK\Downloads\Jal Sanchay tracker\app\src\main\res

@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.jalsanchay.tracker.app-debug-62:/xml_backup_rules.xml.flat",
+        "source": "com.jalsanchay.tracker.app-main-64:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.jalsanchay.tracker.app-debug-62:/xml_data_extraction_rules.xml.flat",
+        "source": "com.jalsanchay.tracker.app-main-64:/xml/data_extraction_rules.xml"
+    }
+]
